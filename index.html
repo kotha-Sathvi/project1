@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simple To‑Do List</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>To‑Do List</h1>
+
+    <form id="todo-form" class="todo-form" aria-label="Add a new to-do">
+      <input id="todo-input" type="text" placeholder="What do you want to do?" autocomplete="off" />
+      <button type="submit">Add</button>
+    </form>
+
+    <ul id="todo-list" class="todo-list" aria-live="polite"></ul>
+
+    <div class="controls">
+      <button id="clear-done">Clear completed</button>
+      <button id="clear-all">Clear all</button>
+      <div id="stats" class="stats">0 items</div>
+    </div>
+
+    <footer class="footer">
+      <p>Built to learn Git and GitHub — features: add, complete, edit (double-click), delete, localStorage.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+# Ignore local config and system files
+node_modules/
+.DS_Store
+.vscode/
+dist/
+*.log
